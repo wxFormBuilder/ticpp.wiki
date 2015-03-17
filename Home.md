@@ -4,5 +4,5 @@ Get Help:
   * [TinyXML++ Discussion Group](http://groups.google.com/group/ticpp)
 
 Documentation:
-  * [Online](http://ticpp.googlecode.com/svn/docs/ticpp.html)
-  * [Download](http://ticpp.googlecode.com/svn/docs/TinyXMLHelp_v2.5.3.chm)
+  * [Online](http://rawgit.com/rjpcomputing/ticpp/docs/ticpp.html)
+  * [Download](http://rawgit.com/rjpcomputing/ticpp/docs/TinyXMLHelp_v2.5.3.chm)
